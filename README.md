@@ -64,3 +64,20 @@ Markdown
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RoshanWorkIT&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
+
+---
+
+---
+
+### 🚀 Featured Projects
+
+#### 🎬 [StreamPulse OTT — SQL Data Analytics Case Study](https://github.com/RoshanWorkIT/streampulse-ott-sql-analytics)
+* **Tools:** MySQL, Relational Database Design, SQL Analytics
+* **Overview:** Designed a 5-table normalized MySQL database (`streampulse_analytics`) and wrote 25 basic-to-advanced SQL queries (multi-table joins, correlated subqueries, completion rate KPIs, and churn detection) to analyze viewer engagement, device preferences, and content ROI.
+* **Key Impact:** Identified original Sci-Fi/Thriller series as the top retention driver, Smart TVs as the highest binge-watching platform (226.5 min/session), and flagged "Window Shopper" churn risks for targeted push-notification campaigns.
+
+
+#### 🛍️ [Vrinda Store — Annual Sales Data Analysis (Excel)](https://github.com/RoshanWorkIT/vrinda-store-excel-sales-analysis)
+* **Tools:** Microsoft Excel, Pivot Tables, Pivot Charts, Interactive Slicers, Data Cleaning
+* **Overview:** Analyzed 31,047 e-commerce orders (₹21.18M+ total sales) from Vrinda Store's 2022 dataset to build an interactive executive dashboard tracking monthly sales trends, customer demographics, order fulfillment, and channel performance.
+* **Key Impact:** Identified Adult Women (34.59% of orders), top 3 marketplaces—Amazon, Myntra, and Flipkart (80.5% of orders)—and Maharashtra/Karnataka/UP as the primary growth drivers for 2023 marketing strategy.
