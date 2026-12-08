@@ -1,32 +1,66 @@
-<h1 align="center">Hi 👋, I'm Roshan Parmar</h1>
-<h3 align="center">I am Data Analyst and Data Science Student</h3>
+Markdown
+<h1 align="center">Hi, I'm Roshan Parmar 👋</h1>
+<h3 align="center">Data Science & Analytics with Artificial Intelligence</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=roshanworkit&label=Profile%20views&color=0e75b6&style=flat" alt="roshanworkit" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=roshanworkit" alt="roshanworkit" /></a> </p>
-
-- 🔭 I’m currently working on [Vrinda Store Data Analysis](https://github.com/RoshanWorkIT/Excel_Dashboard_Project)
-
-- 🌱 I’m currently learning **MYSQL,Python,Pandas,NumPy**
-
-- 🤝 I’m looking for help with **Vrinda Store Data Analysis**
-
-- 💬 Ask me about **Excel and Tableau**
-
-- 📫 How to reach me **roshanparmar.work@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/r_o_s_h_a_n_9_0" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="r_o_s_h_a_n_9_0" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/https://www.hackerrank.com/profile/roshanparmar22" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="https://www.hackerrank.com/profile/roshanparmar22" height="30" width="40" /></a>
+<p align="center">
+  Transforming raw data into clear business decisions through dynamic modeling, relational databases, interactive BI dashboards, and statistical analysis.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="mailto:roshanparmar.work@gmail.com">
+    <img src="https://img.shields.io/badge/Email-roshanparmar.work%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/RoshanWorkIT">
+    <img src="https://img.shields.io/badge/GitHub-RoshanWorkIT-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=roshanworkit&show_icons=true&locale=en&layout=compact" alt="roshanworkit" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=roshanworkit&show_icons=true&locale=en" alt="roshanworkit" /></p>
+### 👨‍💻 About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=roshanworkit&" alt="roshanworkit" /></p>
+- 🎓 Pursuing **Data Science & Analytics with AI** at **Itvedant Education** and undergraduate studies at **Dr. Babasaheb Ambedkar Open University (BAOU)**
+- 📊 Focused on **Business Intelligence, Exploratory Data Analysis (EDA), Statistical Modeling, and Machine Learning**
+- 🛠️ Core analytics stack: **Microsoft Excel, MySQL, Tableau, Power BI, and Python**
+- 🏆 Participant in **CyberAIthon 2026 (BAOU)** and the **National Workshop on Cyber Security & AI**
+- 📍 Based in **Gandhinagar, Gujarat, India**
+- 📫 Reach me at **roshanparmar.work@gmail.com**
 
+---
+
+### 🛠️ Core Tech Stack
+
+#### **Business Intelligence & Analytics**
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+#### **Data Science, Statistics & AI**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+
+---
+
+### 📌 Key Capabilities
+
+| Domain | Tools & Techniques |
+| :--- | :--- |
+| **Spreadsheet Analytics** | Dynamic formula-driven Excel models, Pivot Tables, Goal Seek, Macros & VBA |
+| **Database & SQL** | MySQL relational schema design, complex joins, aggregations, and subqueries |
+| **Power BI** | Power BI Desktop & Service, DAX calculations, Dataflows, Scheduled Refreshes, Data Gateways |
+| **Tableau** | Interactive dashboards, data storytelling, forecasting, clustering, and dashboard actions |
+| **Data Science & AI** | Python (NumPy, Pandas, SciPy), EDA, Probability Distributions, Hypothesis Testing, Supervised ML |
+
+---
+
+### 📈 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=RoshanWorkIT&show_icons=true&theme=tokyonight&hide_border=true" alt="RoshanWorkIT GitHub Stats" />
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RoshanWorkIT&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
